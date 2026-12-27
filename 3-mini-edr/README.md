@@ -1,8 +1,8 @@
-\# Övning 3 - AV/EDR Malware Test i Windows
+# Övning 3 - AV/EDR Malware Test i Windows
 
 
 
-\## Beskrivning
+## Beskrivning
 
 
 
@@ -46,11 +46,11 @@ EICAR är en ofarlig testsignatur och används endast i utbildningssyfte.
 
 
 
-\## Användning
+## Användning
 
 
 
-\### Förutsättningar
+### Förutsättningar
 
 
 
@@ -64,7 +64,7 @@ EICAR är en ofarlig testsignatur och används endast i utbildningssyfte.
 
 
 
-\### 1. Kör Python-skriptet
+### 1. Kör Python-skriptet
 
 
 
@@ -98,7 +98,7 @@ filen för att kontrollera om den finns kvar.
 
 
 
-\### 2. Kör PowerShell-skriptet
+### 2. Kör PowerShell-skriptet
 
 
 
@@ -126,7 +126,7 @@ Resultatet visar tidpunkt, händelse-ID och loggmeddelande.
 
 
 
-\### Säkerhet
+### Säkerhet
 
 
 
@@ -140,7 +140,7 @@ antivirusprogrammet aktiverat.
 
 
 
-\## Testresultat
+## Testresultat
 
 
 
@@ -148,7 +148,7 @@ Testdatum: 2026-12-27
 
 
 
-\### EICAR och VirusTotal
+### EICAR och VirusTotal
 
 
 
@@ -172,7 +172,7 @@ VirusTotal identifierade EICAR-testsignaturen.
 
 
 
-\### Microsoft Defender
+### Microsoft Defender
 
 
 
@@ -216,7 +216,7 @@ Felkod: 0x00000000
 
 
 
-\### Windows Defender Telemetri
+### Windows Defender Telemetri
 
 
 
@@ -238,7 +238,7 @@ både upptäckten och åtgärden mot EICAR-testfilen.
 
 
 
-\### Slutsats
+### Slutsats
 
 
 
@@ -260,7 +260,7 @@ genom både praktiska tester och analys av säkerhetsloggar.
 
 
 
-\## Bevisbild
+## Bevisbild
 
 
 
@@ -269,6 +269,5 @@ Följande bild visar körningen av Python- och PowerShell-skripten,
 VirusTotal-resultatet samt Microsoft Defenders karantänåtgärd.
 
 
-
-!\[Bevis från AV/EDR-testet](dump.png)
+![Bevis från AV/EDR-testet](dump.png)
 
