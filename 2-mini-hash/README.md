@@ -126,6 +126,31 @@ Testet visar att lösenord som inte hittas i CrackStation
 fortfarande kan knäckas genom brute-force om
 lösenordens möjliga kombinationer är begränsade.
 
+## Säkerhetsreflektion
+
+Testerna visade att CrackStation inte kunde hitta mina
+10-siffriga lösenord genom uppslagning i sin databas.
+
+Hashcat kunde däremot knäcka samtliga 10 lösenord med
+en brute-force-attack på cirka 38 sekunder.
+
+Det visar att ett lösenord inte automatiskt är säkert
+bara för att det saknas i en databas med kända hashvärden.
+
+Python-modulen secrets gör lösenorden svårare att förutsäga
+än random, men skyddar inte mot brute-force om lösenorden
+har för få möjliga kombinationer.
+
+Eftersom lösenorden endast innehåller 10 siffror finns
+det 10 miljarder möjliga kombinationer.
+
+MD5 är dessutom en snabb och osaltad hashfunktion i
+denna övning, vilket gör det möjligt att testa många
+lösenordskandidater på kort tid.
+
+I riktiga system bör lösenord lagras med en modern,
+saltad lösenordshashfunktion, exempelvis Argon2id
+eller bcrypt.
 
 ---
 
