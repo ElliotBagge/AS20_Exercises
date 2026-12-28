@@ -125,3 +125,14 @@ Resultatet blev:
 Testet visar att lösenord som inte hittas i CrackStation
 fortfarande kan knäckas genom brute-force om
 lösenordens möjliga kombinationer är begränsade.
+
+
+---
+
+## 🏴‍☠️ Pwned by Kim Källström
+
+**10/10 passwords recovered.**
+
+*"Dina lösenord höll ungefär lika länge som min motivation att plugga :P "*
+
+![Pwned](pwned.png)
