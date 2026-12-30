@@ -26,7 +26,7 @@ def generate_random_number_string():
     Example:
         '4738291650'  # Random 10-digit string
     """
-    # Använder random.choice för att välja siffror (hyfasd randomisering)
+    # Använder secrets.choice för att generera kryptografiskt säkra slumpmässiga siffror
     # Skapar en någorlunda enhetlig fördelning över alla möjliga 10-siffriga kombinationer
     return ''.join(secrets.choice("0123456789") for X in range(PWD_LGT))
 
