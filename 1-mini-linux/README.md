@@ -88,3 +88,10 @@ från kommandot w.
 - Vissa kommandon kan saknas på andra Linux-distributioner.
 - Skripten är enkla utbildningsövningar och är inte avsedda
   som fullständiga säkerhetsverktyg.
+
+## Skärmdump från testkörning
+
+Följande bild visar script.sh vid körning i Kali Linux.
+Skriptet hämtar systeminformation med tio olika Linux-kommandon.
+
+![Testkörning av Mini Linux](dump.png)
