@@ -1,4 +1,4 @@
-# Applied Script - CS26
+# Applied Script – Övningar 1–3 | CS26
 
 Detta repository innehåller mina övningar från kursen
 Applied Script (20p) inom utbildningen IT- och
